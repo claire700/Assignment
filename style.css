@@ -1,0 +1,77 @@
+fieldset{
+	margin-top: 100px;
+	height: 450px;
+	width: 25%;
+	border-bottom: none;
+	border-top: 4px solid black;
+}
+form{
+	margin-top: 30px;
+}
+
+.span{
+	color: blue;
+}
+a{
+	text-decoration: none;
+}
+.nb{
+	font-size: 30px;
+	font-family: Segoe UI Black;
+	font-weight: bold;
+}
+.span1{
+	color: blue;
+}
+
+input[type='text'],input[type='password']{
+	height: 30px;
+	width: 90%;
+	border: none;
+	border-bottom: 1px solid black;
+}
+.label{
+	font-weight: bold;
+	font-family: sans-serif;
+}
+input[type='submit']{
+	height: 40px;
+	width: 30%;
+	background: blue;
+	color: white;
+	border: none;
+	border-radius: 5px;
+}
+input[type='button']{
+	height: 40px;
+	width: 40%;
+	background: blue;
+	border: none;
+	border-radius: 5px;
+	color: white;
+}
+
+input[type='button']:hover{
+	background: white;
+	border: 2px solid black;
+	color: black;
+}
+
+input[type='submit']:hover{
+	background: white;
+	color: black;
+	border: 2px solid black;
+}
+
+table{
+	width: 60%;
+	margin-left: 25	%;
+}
+
+legend{
+	font-family: Algerian;
+	font-size: 25px;
+}
+
+
+
